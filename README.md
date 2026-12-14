@@ -21,7 +21,7 @@
 
 ```bash
 $ whoami
-> cyber_defender | appsec_analyst | Red_teamer 
+> Application_Security_Enginner | Pentester | Offensive_Security 
 ```
 ![Visitors](https://komarev.com/ghpvc/?username=goncalves00&color=green&style=plastic&label=VISITORS)
 
