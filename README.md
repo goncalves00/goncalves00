@@ -122,7 +122,7 @@ $ whoami
 ## `> ./focus --current`
 
 ```
-[*] AppSec            → OWASP Top 10 | web vulnerabilities | secure code review
+[*] Application_Security           → OWASP Top 10 | web vulnerabilities | secure code review
 [*] Red Team         → penetration testing | exploitation | adversary simulation
 [*] Defesa Cibernética → graduated | always learning
 ```
